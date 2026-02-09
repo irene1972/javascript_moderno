@@ -23,7 +23,9 @@
         });
 
         botonCalcular.addEventListener('click', (e) => calcular(e));
-        botonReset.addEventListener('click', () => valor = 0);
+        botonReset.addEventListener('click', () => {
+            location.reload();
+        });
 
         function validarCampo(e, valor, referencia) {
             const mensaje = 'El campo debe ser numérico';
