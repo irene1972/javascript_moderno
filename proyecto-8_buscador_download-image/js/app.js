@@ -88,7 +88,8 @@
                             .then(blob => {
                                 const a = document.createElement('a');
                                 a.href = URL.createObjectURL(blob);
-                                a.download = 'imagen.jpg';
+                                const randomName=Math.floor(Math.random()*1000000)+"_n.jpg"
+                                a.download = randomName;
                                 document.body.appendChild(a);
                                 a.click();
                                 document.body.removeChild(a);
