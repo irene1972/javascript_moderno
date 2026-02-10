@@ -1,5 +1,5 @@
 // Array con propiedades de ejemplo
-const properties = [
+export const properties = [
     { 
       id: "1asw123ghv",
       imagen: "images/apartamento-1.jpg",
