@@ -115,7 +115,30 @@ header ul {
     overflow: scroll;
     height: 380px;
 }
-
+.show{
+    display: flex;
+    flex-direction: column;
+}
+.flex{
+    display: flex;
+    gap:1rem;
+}
+.cart-products img{
+    padding-top: 1rem;
+    width: 10rem;
+    height: 7rem;
+}
+.results-cart{
+    display: flex;
+    flex-direction: column;
+}
+.elemento{
+    display: flex;
+    gap: 1rem;
+}
+.parte2{
+    flex:0 0 50%;
+}
 .cart:hover{
     margin-bottom: 16px;
     -webkit-transition-duration: .5s;
@@ -124,7 +147,7 @@ header ul {
 }
 
 .vercarrito {
-	display: none;
+	/*display: none;*/
 	padding: 8px 0.9em;
 	background-color: #383a40;
 	color: #fff;
